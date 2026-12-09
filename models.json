@@ -1,0 +1,162 @@
+{
+  "_comment": "Pinned model roster for food-law-eval v1. Nothing runs live unless enabled=true AND PREREGISTRATION.md says STATUS: LOCKED AND --live is passed. Prices are USD per 1M tokens. expected_output_tokens is a dry-run ASSUMPTION (thinking tokens bill as output); replace with the measured mean after a pilot. All ids and list prices pinned 2026-12-09. Gemini runs at the provider default temperature (like Claude and OpenAI).",
+  "models": [
+    {
+      "config_id": "claude-opus-5-5_effort-high",
+      "id": "claude-opus-5-5",
+      "provider": "anthropic",
+      "enabled": true,
+      "supports_temperature": false,
+      "thinking": {
+        "type": "adaptive"
+      },
+      "effort": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 5000,
+      "input_usd_per_1m": 4.0,
+      "output_usd_per_1m": 20.0,
+      "cache_write_usd_per_1m": 5.0,
+      "cache_read_usd_per_1m": 0.2,
+      "phase": 1
+    },
+    {
+      "config_id": "claude-sonnet-5-5_effort-high",
+      "id": "claude-sonnet-5-5",
+      "provider": "anthropic",
+      "enabled": true,
+      "supports_temperature": false,
+      "thinking": {
+        "type": "adaptive"
+      },
+      "effort": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 5000,
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 10.0,
+      "cache_write_usd_per_1m": 2.5,
+      "cache_read_usd_per_1m": 0.1,
+      "phase": 1
+    },
+    {
+      "config_id": "claude-haiku-5-5_effort-high",
+      "id": "claude-haiku-5-5",
+      "provider": "anthropic",
+      "enabled": true,
+      "supports_temperature": false,
+      "thinking": {
+        "type": "adaptive"
+      },
+      "effort": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 3500,
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.5,
+      "cache_write_usd_per_1m": 0.125,
+      "cache_read_usd_per_1m": 0.01,
+      "phase": 1
+    },
+    {
+      "config_id": "gpt-6.2-astra_effort-high",
+      "id": "gpt-6.2-astra",
+      "provider": "openai",
+      "phase": 1,
+      "enabled": true,
+      "_note": "Pinned 2026-12-09. API lists only this alias (no dated snapshot); response_model_id is logged per row.",
+      "supports_temperature": false,
+      "reasoning_effort": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 5000,
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0
+    },
+    {
+      "config_id": "gpt-6.2-sol_effort-high",
+      "id": "gpt-6.2-sol",
+      "provider": "openai",
+      "phase": 1,
+      "enabled": true,
+      "_note": "Pinned 2026-12-09. API lists only this alias (no dated snapshot); response_model_id is logged per row.",
+      "supports_temperature": false,
+      "reasoning_effort": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 5000,
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 10.0
+    },
+    {
+      "config_id": "gemini-4-carbon_thinking-high",
+      "id": "gemini-4-carbon",
+      "provider": "gemini",
+      "phase": 1,
+      "enabled": true,
+      "_note": "Pinned 2026-12-09. API lists only this alias (no dated snapshot); response_model_id is logged per row.",
+      "supports_temperature": false,
+      "thinking_level": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 5000,
+      "input_usd_per_1m": 4.0,
+      "output_usd_per_1m": 20.0
+    },
+    {
+      "config_id": "gemini-3.8-flash_thinking-high",
+      "id": "gemini-3.8-flash",
+      "provider": "gemini",
+      "phase": 1,
+      "enabled": true,
+      "_note": "Pinned 2026-12-09. API lists only this alias (no dated snapshot); response_model_id is logged per row. Priced at the Jan 1, 2027 rate ($1.50/$7.50); before then the list price is $0.75/$3.75.",
+      "supports_temperature": false,
+      "thinking_level": "high",
+      "max_output_tokens": 16000,
+      "expected_output_tokens": 5000,
+      "input_usd_per_1m": 1.5,
+      "output_usd_per_1m": 7.5
+    },
+    {
+      "config_id": "claude-fable-5-2_effort-max",
+      "id": "claude-fable-5-2",
+      "provider": "anthropic",
+      "phase": 2,
+      "enabled": false,
+      "_note": "PHASE 2 (PREREGISTRATION section 8): run only if the Phase 1 trigger fires. Cache prices verified 2026-12-09 ($10 write / $0.20 read per 1M).",
+      "supports_temperature": false,
+      "thinking": {
+        "type": "adaptive"
+      },
+      "effort": "max",
+      "max_output_tokens": 32000,
+      "expected_output_tokens": 12000,
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0,
+      "cache_write_usd_per_1m": 10.0,
+      "cache_read_usd_per_1m": 0.2
+    },
+    {
+      "config_id": "gpt-6.2-astra_effort-max",
+      "id": "gpt-6.2-astra",
+      "provider": "openai",
+      "phase": 2,
+      "enabled": false,
+      "_note": "PHASE 2 (PREREGISTRATION section 8): run only if the Phase 1 trigger fires.",
+      "supports_temperature": false,
+      "reasoning_effort": "max",
+      "max_output_tokens": 32000,
+      "expected_output_tokens": 12000,
+      "input_usd_per_1m": 8.0,
+      "output_usd_per_1m": 40.0
+    },
+    {
+      "config_id": "gemini-4-carbon_thinking-max",
+      "id": "gemini-4-carbon",
+      "provider": "gemini",
+      "phase": 2,
+      "enabled": false,
+      "_note": "PHASE 2 (PREREGISTRATION section 8): run only if the Phase 1 trigger fires. thinkingLevel max accepted by the API 2026-12-09.",
+      "supports_temperature": false,
+      "max_output_tokens": 32000,
+      "expected_output_tokens": 12000,
+      "input_usd_per_1m": 4.0,
+      "output_usd_per_1m": 20.0,
+      "thinking_level": "max"
+    }
+  ]
+}
